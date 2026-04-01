@@ -3,7 +3,8 @@ var h3 = document.querySelector("h3");
 var check = 0;
 
 btn.addEventListener("click", function () {
-    if (check == 0) {
+    setTimeout(function(){
+        if (check == 0) {
         h3.innerHTML = " Friends";
         h3.style.color = "Green";
         btn.innerHTML = "Remove friend";
@@ -14,4 +15,5 @@ btn.addEventListener("click", function () {
         btn.innerHTML = "Add friend";
         check = 0;
     }
+    },3000)
 });
